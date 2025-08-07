@@ -1,0 +1,18 @@
+# Fichiers système (Windows/macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dossiers d’éditeurs
+.vscode/
+.idea/
+
+# Node.js (si jamais tu l’utilises plus tard)
+node_modules/
+
+# Logs
+*.log
+
+# Dossiers de tests temporaires
+temp/
+tmp/
